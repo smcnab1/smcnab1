@@ -1,67 +1,41 @@
-# Hey, I'm Sam <img src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f44b.gif" width="30" height="30" alt="Waving hand">
+# Sam McNab
 
-**Paramedic. Simulation Technologist. Software Builder.**
+**Full-stack developer | Applied AI | Healthcare technology**
 
-I build practical software at the intersection of healthcare, simulation and technology - from platforms for simulation teams to small tools that make everyday workflows easier.
+I'm a UK-based software builder, registered paramedic and senior lecturer in simulation and immersive technologies. I build practical software that solves real problems, combining experience in healthcare, education and product development.
 
-[Browse public repositories](https://github.com/smcnab1?tab=repositories) · [Visit my portfolio](https://sammcnab.co.uk)
+[Portfolio](https://sammcnab.co.uk) · [GitHub projects](https://github.com/smcnab1?tab=repositories)
 
----
+## Featured work
 
-## Featured projects
+| Project | What I've built |
+| :--- | :--- |
+| **[SimHQ](https://simhq.app)** | A full-stack SaaS platform for managing healthcare simulation operations, rooms, resources and team workflows. Currently in development. |
+| **[Sherlock Timeline](https://github.com/smcnab1/sherlock-timeline)** | An open-source investigation workspace for interactive timelines, evidence management and case analysis. Built with Next.js, PostgreSQL and Prisma. |
+| **[Pokelet](https://github.com/smcnab1/pokelet)** | An open-source native macOS app with animated cursor companions, customisation and a focus on privacy. **[Download](https://github.com/smcnab1/pokelet/releases)** |
+| **[SimuGen](https://github.com/smcnab1/SimuGen)** | An open-source ChatGPT plugin for designing, running, debriefing and reviewing clinical simulations. **[Project website](https://smcnab1.github.io/SimuGen/)** |
+| **Personal Hub** *(private project)* | A cross-platform personal workspace for capturing tasks, organising information and coordinating AI-assisted workflows across web and macOS. |
 
-### [SimHQ](https://simhq.app)
+### Developer tools
 
-**Software for running healthcare simulation services.**
+- **[Cheatsheets Remastered](https://github.com/smcnab1/cheatsheets-remastered)** - Developer references, custom Markdown and GitHub synchronisation in Raycast.
+- **[Gradient Generator](https://github.com/smcnab1/gradient-generator)** - Create and export gradients for CSS, Tailwind and SwiftUI.
+- **[Luxafor Controller](https://github.com/smcnab1/luxafor-controller)** - Raycast integration for controlling compatible Luxafor lights.
 
-A SaaS platform I'm building to bring simulation operations into one place - including rooms, resources, assets, team workflows and organisational management.
+## Technical toolkit
 
-[Website](https://simhq.app)
+| Area | Technologies |
+| :--- | :--- |
+| Web development | TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| Native development | Swift, SwiftUI |
+| Backend & infrastructure | Node.js, PostgreSQL, Prisma, Convex, Supabase, Vercel |
+| Tooling & delivery | Git, GitHub Actions, Raycast |
+| Applied AI | ChatGPT plugins, AI-assisted workflows |
 
-### [Pokelet](https://github.com/smcnab1/pokelet)
-
-**A little personality for your Mac cursor.**
-
-A free, open-source macOS app with four animated pointer characters, custom colours, sizes and click effects. Built to be lightweight, playful and privacy-conscious.
-
-[Download](https://github.com/smcnab1/pokelet/releases) · [Website](https://smcnab1.github.io/pokelet/) · [Source code](https://github.com/smcnab1/pokelet)
-
-### [SimuGen](https://github.com/smcnab1/SimuGen)
-
-**Clinical simulation scenario design with ChatGPT.**
-
-An open-source ChatGPT plugin that helps healthcare educators create structured scenarios with patient presentations, learning objectives, clinical progression, faculty guidance and debrief questions.
-
-[Website](https://smcnab1.github.io/SimuGen/) · [Source code](https://github.com/smcnab1/SimuGen)
-
----
-
-## Other projects
-
-### Raycast extensions
-
-- **[Gradient Generator](https://github.com/smcnab1/gradient-generator)** - Create, preview and export gradients for CSS, Tailwind and SwiftUI.
-- **[Cheatsheets Remastered](https://github.com/smcnab1/cheatsheets-remastered)** - Browse developer references and organise custom cheatsheets.
-- **[Luxafor Controller](https://github.com/smcnab1/luxafor-controller)** - Control compatible Luxafor lights from Raycast.
-
-### Open-source and education
-
-- **[Magna](https://github.com/UWLSimulationCentre/Magna)** - A multi-screen patient monitor emulator for healthcare simulation.
-- **[ModuMate](https://github.com/smcnab1/modu-mate)** - Browser-based tools for producing reusable module and learning content.
-- **[Project Template](https://github.com/smcnab1/project-template)** - A reusable starting point for new GitHub projects.
+I care about accessible interfaces, maintainable code, automated testing and software that is useful in practice.
 
 ---
 
-## What I work with
+**Open to frontend and full-stack engineering opportunities, particularly in healthtech, education and applied AI.**
 
-TypeScript, React, Next.js, Swift, Tailwind CSS, Vercel and Raycast.
-
-My interests include full-stack development, healthcare simulation, immersive learning, accessible design and AI-assisted workflows.
-
----
-
-## Elsewhere
-
-This GitHub account is primarily for my software and professional projects.
-
-**[sammcnab.co.uk](https://sammcnab.co.uk)** - Professional background, projects and other work.
+[Find out more at sammcnab.co.uk](https://sammcnab.co.uk)
