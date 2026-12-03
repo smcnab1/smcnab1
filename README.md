@@ -6,6 +6,8 @@ I'm a UK-based software builder, registered paramedic and senior lecturer in sim
 
 [Portfolio](https://sammcnab.co.uk) · [GitHub projects](https://github.com/smcnab1?tab=repositories)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=smcnab1&theme=0)](https://git-wrapped.com/profiles/smcnab1)
+
 ## Featured work
 
 | Project | What I've built |
