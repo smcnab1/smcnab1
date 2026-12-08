@@ -2,7 +2,7 @@
 
 **Full-stack developer | Applied AI | Healthcare technology**
 
-I'm a UK-based software builder, registered paramedic and senior lecturer in simulation and immersive technologies. I build practical software that solves real problems, combining experience in healthcare, education and product development.
+I'm a UK-based software builder and registered paramedic working at the intersection of healthcare, education and technology. I build practical digital products using full-stack development, AI and automation.
 
 [Portfolio](https://sammcnab.co.uk) · [GitHub projects](https://github.com/smcnab1?tab=repositories)
 
