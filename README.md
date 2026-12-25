@@ -17,7 +17,7 @@ I'm a UK-based software builder and registered paramedic working at the intersec
 | **[Pokelet](https://github.com/smcnab1/pokelet)** | An open-source native macOS app with animated cursor companions, customisation and a focus on privacy. **[Download](https://github.com/smcnab1/pokelet/releases)** |
 | **[SimuGen](https://github.com/smcnab1/SimuGen)** | An open-source ChatGPT plugin for designing, running, debriefing and reviewing clinical simulations. **[Project website](https://smcnab1.github.io/SimuGen/)** |
 | **[Family Archive Template](https://github.com/smcnab1/family-archive-template)** | A free, open-source template for building your own family tree and research archive site, hosted on your own Cloudflare account. |
-| **[DAI](https://dai.sammcnab.co.uk)** *(private project)* | Department of Artificial Incompetence: an office simulation of a fleet of AI agents, with job titles, an org chart and a chief of staff. |
+| **DAI** *(private project)* | Department of Artificial Incompetence: an office simulation of a fleet of AI agents, with job titles, an org chart and a chief of staff. |
 
 ### Developer tools
 
